@@ -3,6 +3,6 @@ Allow: /
 
 Sitemap: https://study-apps.com/sitemap-index.xml
 Sitemap: https://study-apps.com/sitemap.xml
-Sitemap: https://study-apps.com/stats-pre1/sitemap.xml
-Sitemap: https://study-apps.com/stats-g2/sitemap.xml
 Sitemap: https://study-apps.com/stats-g3/sitemap.xml
+Sitemap: https://study-apps.com/stats-g2/sitemap.xml
+Sitemap: https://study-apps.com/stats-pre1/sitemap.xml

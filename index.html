@@ -63,7 +63,8 @@
       header.site .tagline { margin: 0; font-size: 0.95rem; color: #dbeafe; }
       header.site .lead { margin: 0; max-width: 760px; color: #eff6ff; }
       nav.global { background: #fff; border-bottom: 1px solid #e5e7eb; position: sticky; top: 0; z-index: 10; }
-      nav.global ul { display: flex; gap: 4px; margin: 0; padding: 8px 0; list-style: none; overflow-x: auto; white-space: nowrap; }
+      nav.global ul { display: flex; gap: 4px; margin: 0; padding: 8px 0; list-style: none; flex-wrap: wrap; }
+      @media (max-width: 640px) { nav.global { position: static; } nav.global ul { gap: 0; } nav.global a { padding: 6px 9px; font-size: 0.88rem; } }
       nav.global a { display: inline-block; padding: 7px 12px; color: #1f2937; text-decoration: none; font-size: 0.92rem; border-radius: 999px; }
       nav.global a:hover { background: #eff6ff; color: #1e3a8a; }
       main { padding: 36px 0 48px; }
